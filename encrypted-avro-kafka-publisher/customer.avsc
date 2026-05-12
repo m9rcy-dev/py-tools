@@ -1,0 +1,11 @@
+{
+  "type": "record",
+  "name": "CustomerEvent",
+  "namespace": "com.example",
+  "fields": [
+    { "name": "customerId", "type": "string" },
+    { "name": "name", "type": "string" },
+    { "name": "amount", "type": "double" },
+    { "name": "eventDateTime", "type": "string" }
+  ]
+}

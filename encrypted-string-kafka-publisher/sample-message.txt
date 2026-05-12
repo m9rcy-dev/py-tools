@@ -1,0 +1,2 @@
+This is a sample long string payload for local Kafka encryption testing.
+You can replace this file with any UTF-8 text, including multi-line content.
